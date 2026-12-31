@@ -165,8 +165,7 @@ with tab1:
 
 with tab2:
     st.subheader("Bulk Mode – Upload CSV")
-    st.markdown("Required columns: `address`, `city`, `state`  
-Optional: `owner`")
+    st.markdown("Required columns: `address`, `city`, `state`  \nOptional: `owner`")
     uploaded_file = st.file_uploader("Upload CSV", type=["csv"], key="bulk")
     if uploaded_file:
         try:
